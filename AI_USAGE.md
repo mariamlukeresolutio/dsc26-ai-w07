@@ -1,16 +1,13 @@
 # AI usage
 
-<!-- Replace every comment below with your own words. Short is fine. Your Track Mentor reads it. -->
-
 ## Tools I used, and for what
 
-<!-- e.g. "Claude for a first regex draft in guards.py; Copilot autocomplete in service.py" -->
+I used Copilot in VS Code to help implement the drift calculations, PII guards, and prediction service; I used pytest for the public checks and ran the drift report on the supplied CSV files.
 
 ## The PII cases my AI-written regex missed at first, and how I found them
 
-<!-- Which case (a digit script, a separator, a near-miss date, a boundary), and how you
-     caught it (a property test, a counter-example, re-reading the spec). -->
+My first national-ID pattern counted only 13 digits in total, so it missed valid 14-digit IDs. The provided redaction test caught it, and I corrected the pattern and checked the date and governorate rules against the specification.
 
 ## One sentence on what my service does when the model is down, written for a pharmacist
 
-<!-- Plain language, no jargon: what the pharmacist sees and why they can still trust it. -->
+If the model is unavailable or gives an unusable answer, you still receive a clearly labeled rule-based risk estimate using stock cover, supplier fill rate, and lead time.
